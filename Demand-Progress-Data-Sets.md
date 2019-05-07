@@ -1,6 +1,6 @@
 ## Appropriations Resources
 
-* **Demand Progress’s FY 2020** ([Requested Appropriations](https://s3.amazonaws.com/demandprogress/documents/Demand_Progress_FY_2020_Appropriations_Requests.pdf))
+* **Demand Progress’s FY 2020** **[Requested Appropriations]**(https://s3.amazonaws.com/demandprogress/documents/Demand_Progress_FY_2020_Appropriations_Requests.pdf)
 * **Demand Progress’s FY 2019 Requested Appropriations**:
 
 ## Budget Resources: Legislative Branch, Congressional Committees, and the Appropriations Committees
